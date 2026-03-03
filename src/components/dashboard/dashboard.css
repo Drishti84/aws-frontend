@@ -1,0 +1,110 @@
+.dashboard-wrapper {
+  width: 100%;
+  max-width: none;
+  margin: 28px 0 0;
+  padding: 0 40px 24px;
+  color: #24292f;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.dashboard-with-navbar {
+  padding-top: 72px;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f0f6fc;
+}
+
+.dashboard-header a {
+  text-decoration: none;
+  color: #0969da;
+  font-weight: 600;
+}
+
+.dashboard-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+}
+
+.dashboard-sections section {
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  padding: 18px 20px;
+  color: #e6edf3;
+}
+
+.dashboard-sections h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: #f0f6fc;
+}
+
+.dashboard-sections ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dashboard-sections li {
+  padding: 10px 0;
+  border-top: 1px solid #d8dee4;
+}
+
+.dashboard-sections li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.dashboard-sections li strong {
+  display: block;
+  font-size: 15px;
+  color: #f0f6fc;
+}
+
+.dashboard-sections li p {
+  margin: 6px 0 0;
+  color: #c9d1d9;
+  font-size: 14px;
+}
+
+.dashboard-search {
+  margin-bottom: 18px;
+}
+
+.dashboard-search input {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: none;
+  background: #0d1117;
+  color: #f0f6fc;
+}
+
+.dashboard-search input::placeholder {
+  color: #8b949e;
+}
+
+@media (max-width: 860px) {
+  .dashboard-wrapper {
+    padding: 0 16px 20px;
+  }
+
+  .dashboard-sections {
+    grid-template-columns: 1fr;
+  }
+}

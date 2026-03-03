@@ -1,0 +1,68 @@
+/* ---------- ROOT FIX (full width layout) ---------- */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ---------- NAVBAR ---------- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  padding: 0 20px;
+  padding-bottom: 10px;
+
+  border-bottom: 2px solid white;
+}
+
+
+/* ---------- LEFT SIDE (logo + title) ---------- */
+nav div {
+  display: flex;
+  align-items: center;
+}
+
+
+/* ---------- LOGO ---------- */
+nav img {
+  height: 50px;
+  border-radius: 100%;
+}
+
+
+/* ---------- TITLE ---------- */
+nav h3 {
+  margin-left: 15px;
+  color: white;
+}
+
+
+/* ---------- NAV LINKS ---------- */
+nav p {
+  margin-left: 50px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+
+/* ---------- HOVER EFFECT ---------- */
+nav h3:hover,
+nav p:hover {
+  text-decoration: underline;
+}
+
+
+/* ---------- SEARCH BAR FIX ---------- */
+.dashboard-search {
+  text-align: left;
+}
+
+.dashboard-search input {
+  width: 300px;
+  margin: 0;
+}
